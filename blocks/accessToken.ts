@@ -1,6 +1,6 @@
 import { AppBlock, lifecycle } from "@slflows/sdk/v1";
 
-const bearerToken: AppBlock = {
+const accessToken: AppBlock = {
   name: "Access Token",
   description: "Exposes OAuth2 tokens as block-level signals",
   category: "OAuth",
@@ -43,4 +43,4 @@ const bearerToken: AppBlock = {
   },
 };
 
-export default bearerToken;
+export default accessToken;

@@ -557,7 +557,7 @@ async function notifyBearerTokenBlocks(): Promise<void> {
   try {
     // Find all bearer token blocks
     const blocksList = await blocksService.list({
-      typeIds: ["bearerToken"],
+      typeIds: ["accessToken"],
     });
 
     if (blocksList.blocks.length === 0) {
